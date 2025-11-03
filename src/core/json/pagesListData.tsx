@@ -1,0 +1,86 @@
+export const pageListData = [
+  {
+   id:"1",
+    Pages: "Home",
+    Page_slug: "/home",
+    Status: "Active",
+  },
+  {
+   id:"2",
+    Pages: "About Us",
+    Page_slug: "/about-us",
+    Status: "Inactive",
+  },
+  {
+   id:"3",
+    Pages: "Contact",
+    Page_slug: "/contact",
+    Status: "Active",
+  },
+  {
+   id:"4",
+    Pages: "Blog",
+    Page_slug: "/blog",
+    Status: "Inactive",
+  },
+  {
+   id:"5",
+    Pages: "FAQ",
+    Page_slug: "/faq",
+    Status: "Active",
+  },
+  {
+   id:"6",
+    Pages: "Privacy Policy",
+    Page_slug: "/privacy-policy",
+    Status: "Inactive",
+  },
+  {
+   id:"7",
+    Pages: "Terms & Conditions",
+    Page_slug: "/terms & conditions",
+    Status: "Active",
+  },
+  {
+   id:"8",
+    Pages: "Support",
+    Page_slug: "/support",
+    Status: "Inactive",
+  },
+  {
+   id:"9",
+    Pages: "Testimonials",
+    Page_slug: "/testimonials",
+    Status: "Active",
+  },
+  {
+   id:"10",
+    Pages: "Invoices",
+    Page_slug: "/invoices",
+    Status: "Inactive",
+  },
+  {
+   id:"11",
+    Pages: "Payments",
+    Page_slug: "/payments",
+    Status: "Active",
+  },
+  {
+   id:"12",
+    Pages: "Expenses",
+    Page_slug: "/expenses",
+    Status: "Inactive",
+  },
+  {
+   id:"13",
+    Pages: "Services",
+    Page_slug: "/services",
+    Status: "Active",
+  },
+  {
+   id:"14",
+    Pages: "Revenue Report",
+    Page_slug: "/revenue_report",
+    Status: "Inactive",
+  },
+];

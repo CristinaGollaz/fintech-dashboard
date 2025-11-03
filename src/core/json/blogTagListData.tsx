@@ -1,0 +1,87 @@
+export const blogTagListData = [
+  {
+    id: "1",
+    img:"avatar-28.jpg",
+    Tag: "Invoicing",
+    Created_Date: "22 Feb 2025",
+    Status: "Active",
+  },
+  {
+    id: "2",
+    Tag: "Accounting",
+    Created_Date: "07 Feb 2025",
+    Status: "Inactive",
+  },
+  {
+    id: "3",
+    Tag: "ExpenseManagement",
+    Created_Date: "30 Jan 2025",
+    Status: "Active",
+  },
+  {
+    id: "4",
+    Tag: "FinanceTips",
+    Created_Date: "17 Jan 2025",
+    Status: "Inactive",
+  },
+  {
+    id: "5",
+    Tag: "BusinessFinance",
+    Created_Date: "04 Jan 2025",
+    Status: "Active",
+  },
+  {
+    id: "6",
+    Tag: "Tax&Compilance",
+    Created_Date: "09 Dec 2024",
+    Status: "Inactive",
+  },
+  {
+    id: "7",
+    Tag: "ExpenseTracking",
+    Created_Date: "02 Dec 2024",
+    Status: "Active",
+  },
+  {
+    id: "8",
+    Tag: "Technology",
+    Created_Date: "15 Nov 2024",
+    Status: "Inactive",
+  },
+  {
+    id: "9",
+    Tag: "Reporting",
+    Created_Date: "30 Nov 2024",
+    Status: "Active",
+  },
+  {
+    id: "10",
+    Tag: "SoftwareReview",
+    Created_Date: "12 Oct 2024",
+    Status: "Inactive",
+  },
+  {
+    id: "11",
+    Tag: "CreditManagement",
+    Created_Date: "05 Oct 2024",
+    Status: "Active",
+  },
+  {
+    id: "12",
+    Tag: "DigitalPayments",
+    Created_Date: "09 Sep 2024",
+    Status: "Inactive",
+  },
+  {
+    id: "13",
+    Tag: "MarketInsights",
+    Created_Date: "02 Sep 2024",
+    Status: "Active",
+  },
+  {
+    id: "14",
+    Tag: "EconomicTrends",
+    Created_Date: "07 Aug 2024",
+    Status: "Inactive",
+  },
+];

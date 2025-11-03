@@ -1,0 +1,86 @@
+export const blogCategoriesListData = [
+  {
+   id:"1",
+    Category: "Invoicing",
+    Date: "22 Feb 2025",
+    Status: "Active",
+  },
+  {
+    id:"2",
+    Category: "Accounting",
+    Date: "07 Feb",
+    Status: "Inactive",
+  },
+  {
+    id:"3",
+    Category: "ExpenseManagement",
+    Date: "30 Jan",
+    Status: "Active",
+  },
+  {
+    id:"4",
+    Category: "FinanceTips",
+    Date: "17 Jan",
+    Status: "Inactive",
+  },
+  {
+    id:"5",
+    Category: "BusinessFinance",
+    Date: "04 Jan",
+    Status: "Active",
+  },
+  {
+    id:"6",
+    Category: "Tax&Compilance",
+    Date: "09 Dec",
+    Status: "Inactive",
+  },
+  {
+    id:"7",
+    Category: "ExpenseTracking",
+    Date: "02 Dec",
+    Status: "Active",
+  },
+  {
+    id:"8",
+    Category: "Technology",
+    Date: "15 Nov",
+    Status: "Inactive",
+  },
+  {
+    id:"9",
+    Category: "Reporting",
+    Date: "30 Nov",
+    Status: "Active",
+  },
+  {
+    id:"10",
+    Category: "SoftwareReview",
+    Date: "12 Oct",
+    Status: "Inactive",
+  },
+  {
+    id:"11",
+    Category: "CreditManagement",
+    Date: "05 Oct",
+    Status: "Active",
+  },
+  {
+    id:"12",
+    Category: "DigitalPayments",
+    Date: "09 Sep",
+    Status: "Inactive",
+  },
+  {
+    id:"13",
+    Category: "MarketInsights",
+    Date: "02 Sep",
+    Status: "Active",
+  },
+  {
+    id:"14",
+    Category: "EconomicTrends",
+    Date: "07 Aug",
+    Status: "Inactive",
+  },
+];

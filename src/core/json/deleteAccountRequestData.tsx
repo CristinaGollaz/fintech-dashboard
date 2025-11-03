@@ -1,0 +1,86 @@
+export const DeleteAccountRequestData = [
+  {
+    key: "1",
+    Image: "user-16.jpg",
+    User: "Sarah Michelle",
+    Delete_Request_Date: "04 Mar 2025",
+  },
+  {
+    key: "2",
+    Image: "user-26.jpg",
+    User: "Daniel Patrick",
+    Delete_Request_Date: "20 Feb 2025",
+  },
+  {
+    key: "3",
+    Image: "user-27.jpg",
+    User: "Emily Lauren",
+    Delete_Request_Date: "13 Feb 2025",
+  },
+  {
+    key: "4",
+    Image: "user-28.jpg",
+    User: "Braun Kelton",
+    Delete_Request_Date: "30 Jan 2025",
+  },
+  {
+    key: "5",
+    Image: "user-29.jpg",
+    User: "Jessica Renee",
+    Delete_Request_Date: "17 Jan 2025",
+  },
+  {
+    key: "6",
+    Image: "user-30.jpg",
+    User: "Ryan Christopher",
+    Delete_Request_Date: "22 Dec 2024",
+  },
+  {
+    key: "7",
+    Image: "user-24.jpg",
+    User: "Abigail Harper",
+    Delete_Request_Date: "15 Dec 2024",
+  },
+  {
+    key: "8",
+    Image: "user-31.jpg",
+    User: "Michael Johnson",
+    Delete_Request_Date: "28 Nov 2024",
+  },
+  {
+    key: "9",
+    Image: "user-32.jpg",
+    User: "Madison Brooke",
+    Delete_Request_Date: "12 Nov 2024",
+  },
+  {
+    key: "10",
+    Image: "user-33.jpg",
+    User: "William Andrew",
+    Delete_Request_Date: "25 Oct 2024",
+  },
+  {
+    key: "11",
+    Image: "user-34.jpg",
+    User: "Victoria Celeste",
+    Delete_Request_Date: "18 Oct 2024",
+  },
+  {
+    key: "12",
+    Image: "user-35.jpg",
+    User: "Nathaniel Blake",
+    Delete_Request_Date: "22 Sep 2024",
+  },
+  {
+    key: "13",
+    Image: "user-36.jpg",
+    User: "Natalie Paige",
+    Delete_Request_Date: "15 Sep 2024",
+  },
+  {
+    key: "14",
+    Image: "user-37.jpg",
+    User: "Isabella Claire",
+    Delete_Request_Date: "20 Aug 2024",
+  },
+];
